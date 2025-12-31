@@ -1,0 +1,69 @@
+{
+  "frames": {
+    "kaidann_hidari": {
+      "frame": {"x": 0, "y": 0, "w": 32, "h": 32},
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 32, "h": 32},
+      "sourceSize": {"w": 32, "h": 32}
+    },
+    "kabe_ue": {
+      "frame": {"x": 33, "y": 0, "w": 32, "h": 32},
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 32, "h": 32},
+      "sourceSize": {"w": 32, "h": 32}
+    },
+    "kabe_naka": {
+      "frame": {"x": 66, "y": 0, "w": 32, "h": 32},
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 32, "h": 32},
+      "sourceSize": {"w": 32, "h": 32}
+    },
+    "kaidann_migi": {
+      "frame": {"x": 99, "y": 0, "w": 32, "h": 32},
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 32, "h": 32},
+      "sourceSize": {"w": 32, "h": 32}
+    },
+    "kabe_sita": {
+      "frame": {"x": 132, "y": 0, "w": 32, "h": 32},
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 32, "h": 32},
+      "sourceSize": {"w": 32, "h": 32}
+    },
+    "elebe-ta-_ue_migi": {
+      "frame": {"x": 165, "y": 0, "w": 32, "h": 32},
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 32, "h": 32},
+      "sourceSize": {"w": 32, "h": 32}
+    },
+    "yuka1": {
+      "frame": {"x": 0, "y": 33, "w": 32, "h": 32},
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 32, "h": 32},
+      "sourceSize": {"w": 32, "h": 32}
+    },
+    "elebe-ta-_sita_hidari": {
+      "frame": {"x": 33, "y": 33, "w": 32, "h": 32},
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 32, "h": 32},
+      "sourceSize": {"w": 32, "h": 32}
+    },
+    "elebe-ta-_naka_hidari": {
+      "frame": {"x": 66, "y": 33, "w": 32, "h": 32},
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 32, "h": 32},
+      "sourceSize": {"w": 32, "h": 32}
+    },
+    "elebe-ta-_ue_hidari": {
+      "frame": {"x": 99, "y": 33, "w": 32, "h": 32},
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 32, "h": 32},
+      "sourceSize": {"w": 32, "h": 32}
+    },
+    "elebe-ta-_sita_migi": {
+      "frame": {"x": 132, "y": 33, "w": 32, "h": 32},
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 32, "h": 32},
+      "sourceSize": {"w": 32, "h": 32}
+    },
+    "elebe-ta-_naka_migi": {
+      "frame": {"x": 165, "y": 33, "w": 32, "h": 32},
+      "spriteSourceSize": {"x": 0, "y": 0, "w": 32, "h": 32},
+      "sourceSize": {"w": 32, "h": 32}
+    }
+  },
+  "meta": {
+    "image": "./tileImages.png",
+    "format": "RGBA8888",
+    "scale": "1"
+  }
+}

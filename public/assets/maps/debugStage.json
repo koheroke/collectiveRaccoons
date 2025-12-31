@@ -1,0 +1,35 @@
+{
+  "chipSize": 32,
+  "mapSize": { "width": 15, "height":16 },
+  "initialPosition": {"x": 1, "y": 4},
+  "data": [
+        [1,1,9,5,1,1,0,3,1,1,1,1,1,1,1],
+        [2,2,11,8,2,2,0,3,2,2,2,2,2,2,2],
+        [4,4,7,10,4,4,0,3,4,4,4,4,4,4,4],
+        [6,6,6,6,6,6,6,6,6,6,6,6,6,6,6],
+        [6,6,6,6,6,6,6,6,6,6,6,6,6,6,6],
+        [6,6,6,6,6,6,6,6,6,6,6,6,6,6,6],
+        [6,6,6,6,6,6,6,6,6,6,6,6,6,6,6],
+        [6,6,6,6,6,6,6,6,6,6,6,6,6,6,6],
+        [6,6,6,6,6,6,6,6,6,6,6,6,6,6,6],
+        [6,6,6,6,6,6,6,6,6,6,6,6,6,6,6],
+        [6,6,6,6,6,6,6,6,6,6,6,6,6,6,6],
+        [6,6,6,6,6,6,6,6,6,6,6,6,6,6,6],
+        [6,6,6,6,6,6,6,6,6,6,6,6,6,6,6],
+        [6,6,6,6,6,6,6,6,6,6,6,6,6,6,6],
+        [6,6,6,6,6,6,6,6,6,6,6,6,6,6,6],
+        [1,1,9,5,1,1,0,3,1,1,1,1,1,1,1]
+    ],
+  "tileConfig": {
+      "6": { "frame": "yuka1", "isWall": false, "asset": "debugStage" },
+      "1": { "frame": "kabe_ue", "isWall": true, "asset": "debugStage" },
+      "2": { "frame": "kabe_naka", "isWall": true, "asset": "debugStage" },
+      "4": { "frame": "kabe_sita", "isWall": true, "asset": "debugStage" },
+      "0": { "frame": "kaidann_hidari", "isWall": false, "asset": "debugStage" },
+      "3": { "frame": "kaidann_migi", "isWall": false, "asset": "debugStage" }
+  },
+  "objects": [
+    { "id": "elebe-ta-", "x": 3, "y": 10,"width":2, "height":3,"script": "open_elebe-ta-" }
+  ], 
+  "useAssets": ["debugStage"]
+}

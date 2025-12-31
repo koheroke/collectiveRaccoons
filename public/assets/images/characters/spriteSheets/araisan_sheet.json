@@ -1,0 +1,32 @@
+{
+  "frames": {
+    "arisan_down_0.png": { "frame": {"x":0, "y":0, "w":32, "h":64}, "spriteSourceSize": {"x":0, "y":0, "w":32, "h":64}, "sourceSize": {"w":32, "h":64} },
+    "arisan_down_1.png": { "frame": {"x":32, "y":0, "w":32, "h":64}, "spriteSourceSize": {"x":0, "y":0, "w":32, "h":64}, "sourceSize": {"w":32, "h":64} },
+    "arisan_down_2.png": { "frame": {"x":64, "y":0, "w":32, "h":64}, "spriteSourceSize": {"x":0, "y":0, "w":32, "h":64}, "sourceSize": {"w":32, "h":64} },
+
+    "arisan_left_0.png": { "frame": {"x":0, "y":64, "w":32, "h":64}, "spriteSourceSize": {"x":0, "y":0, "w":32, "h":64}, "sourceSize": {"w":32, "h":64} },
+    "arisan_left_1.png": { "frame": {"x":32, "y":64, "w":32, "h":64}, "spriteSourceSize": {"x":0, "y":0, "w":32, "h":64}, "sourceSize": {"w":32, "h":64} },
+    "arisan_left_2.png": { "frame": {"x":64, "y":64, "w":32, "h":64}, "spriteSourceSize": {"x":0, "y":0, "w":32, "h":64}, "sourceSize": {"w":32, "h":64} },
+
+    "arisan_right_0.png": { "frame": {"x":0, "y":128, "w":32, "h":64}, "spriteSourceSize": {"x":0, "y":0, "w":32, "h":64}, "sourceSize": {"w":32, "h":64} },
+    "arisan_right_1.png": { "frame": {"x":32, "y":128, "w":32, "h":64}, "spriteSourceSize": {"x":0, "y":0, "w":32, "h":64}, "sourceSize": {"w":32, "h":64} },
+    "arisan_right_2.png": { "frame": {"x":64, "y":128, "w":32, "h":64}, "spriteSourceSize": {"x":0, "y":0, "w":32, "h":64}, "sourceSize": {"w":32, "h":64} },
+
+    "arisan_up_0.png": { "frame": {"x":0, "y":192, "w":32, "h":64}, "spriteSourceSize": {"x":0, "y":0, "w":32, "h":64}, "sourceSize": {"w":32, "h":64} },
+    "arisan_up_1.png": { "frame": {"x":32, "y":192, "w":32, "h":64}, "spriteSourceSize": {"x":0, "y":0, "w":32, "h":64}, "sourceSize": {"w":32, "h":64} },
+    "arisan_up_2.png": { "frame": {"x":64, "y":192, "w":32, "h":64}, "spriteSourceSize": {"x":0, "y":0, "w":32, "h":64}, "sourceSize": {"w":32, "h":64} }
+  },
+  "animations": {
+    "walk_up": ["arisan_up_1.png", "arisan_up_2.png"], "stay_up": ["arisan_up_0.png"] ,
+    "walk_down": ["arisan_down_1.png", "arisan_down_2.png"], "stay_down": ["arisan_down_0.png"],
+    "walk_left": ["arisan_left_0.png", "arisan_left_1.png"], "stay_left": ["arisan_left_0.png"] ,
+    "walk_right": ["arisan_right_0.png", "arisan_right_1.png"], "stay_right": ["arisan_right_0.png"] ,
+    "animationSpeed": 0.1
+  },
+  "meta": {
+    "image": "../sprites/araisanSpriteSheet.png",
+    "format": "RGBA8888",
+    "size": {"w": 96, "h": 256},
+    "scale": "1"
+  }
+}
